@@ -63,3 +63,6 @@ a.post-meta__tags:hover,
 }
 .toc-link:hover { color: #4aa2f5 !important; }
 .toc-link::before { background: #4aa2f5 !important; }
+#pagination .page-number.current {
+  background-color: var(--default-bg-color);
+}
